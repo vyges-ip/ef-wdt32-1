@@ -1,0 +1,16 @@
+schema_version: "vyges-upstream-v1"
+upstream:
+  type: "standalone"
+  repo: https://github.com/chipfoundry/EF_WDT32-1
+  branch: main
+  commit: 1a6ab2fa4df4cdb39b153941101c6f730f10fa6b
+  extracted_at: "2026-05-20T21:41:17Z"
+license:
+  spdx: Apache-2.0
+  file: LICENSE
+metadata_locked: false
+notes: |
+  ChipFoundry is the successor org to Efabless (Efabless was shut down).
+  EF_WDT32-1 retains its EF_ prefix as a historical artifact; the IP is
+  now maintained by ChipFoundry under Apache 2.0. Bark-only WDT — wire
+  IRQ to reset logic externally if bite-reset behavior is required.
